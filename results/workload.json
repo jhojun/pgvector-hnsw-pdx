@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "sift",
+    "dim": 128,
+    "rows": 24000,
+    "queries": 3836,
+    "base_sha": "65f737c9cafe86dcae7d4887b7163d739b280ad46940ac68521c5db69e7641a6",
+    "query_sha": "3d039dfa246f141ba444ccde08312f809feb236593d77728148f10a5abca60a3"
+  },
+  {
+    "dataset": "glove",
+    "dim": 100,
+    "rows": 24000,
+    "queries": 3836,
+    "base_sha": "ca2eb5b53389bba4b4ee36196688df5495bc77705a8fd73c63d2635b48b99548",
+    "query_sha": "909be439277199f33bfcc9aa10f2a30ac7ffce2ca6d8186d3591b43959f09e7b"
+  },
+  {
+    "dataset": "fashion",
+    "dim": 784,
+    "rows": 24000,
+    "queries": 3836,
+    "base_sha": "6bece217dd6cce69037180aafa27268355c59b07537dc950d6daf2e5d21cd312",
+    "query_sha": "586ff8709a983d39188d4cdc97a154784e8ad3444499f7ecc3a3eb1425192f3b"
+  },
+  {
+    "dataset": "news",
+    "dim": 256,
+    "rows": 24000,
+    "queries": 3834,
+    "base_sha": "5f278d6ed28e328c6c87d98b2bdc9960c3d59ee93ba0cd3ae93ccdda874d5f78",
+    "query_sha": "e225513149d38209be772d98dc4a4c03ef2710f8729aa555f5c1e5889c664ea1"
+  },
+  {
+    "dataset": "mnist",
+    "dim": 784,
+    "rows": 24000,
+    "queries": 3836,
+    "base_sha": "609d79fc0cb3be3adf45509c0c3d2d3d8a7698835f17de2536b606364efc7ca1",
+    "query_sha": "c5167bc3f9eeabac9893eea8744ba5185d723faedd5e1f708646258c6f0e9b53"
+  }
+]
